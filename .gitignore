@@ -1,0 +1,20 @@
+# Herramientas locales del creador (no subir al repositorio)
+Subir_a_GitHub.bat
+Subir_a_GitHub.ps1
+
+# Backups locales generados por el oficial dentro de WoW (no subir datos privados del guild)
+Backups/ULTIMO_BACKUP.json
+Backups/ULTIMO_BACKUP.txt
+Backups/LegionDKP_*.json
+Backups/LegionDKP_*.txt
+Backups/*.bak
+
+# Temporales y paquetes locales
+*.zip
+*.rar
+*.tmp
+*.bak
+*.log
+.DS_Store
+Thumbs.db
+Desktop.ini

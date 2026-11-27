@@ -1,0 +1,42 @@
+## Interface: 16001
+## Title: |cff9d6bffLegion|r|cffd9a441DKP|r
+## Notes: Sistema sincronizado de DKP con Decay Semanal para la hermandad Legión de las Sombras / Synced DKP & Weekly Decay Manager. Type /lds.
+## Author: Legión de las Sombras
+## Version: 1.0.0
+## SavedVariables: LegionDKP_DB, LegionDKP_Backups
+## SavedVariablesPerCharacter: LegionDKP_CharDB
+## OptionalDeps: Titan
+## AddonCompartmentFunc: LegionDKP_OnAddonCompartmentClick
+## IconTexture: Interface\AddOns\LegionDKP\Media\Logo.tga
+## X-Category: Guild, Raid
+## X-Guild: Legión de las Sombras
+
+Locales\Locale.lua
+Locales\esES.lua
+Locales\enUS.lua
+
+Core\Constants.lua
+Core\Util.lua
+Core\Codec.lua
+Core\Security.lua
+Core\Database.lua
+Core\DKP.lua
+Core\Comms.lua
+
+Modules\Attendance.lua
+Modules\Auction.lua
+Modules\LootHook.lua
+Modules\ExportImport.lua
+
+GUI\Theme.lua
+GUI\Widgets.lua
+GUI\Dialogs.lua
+GUI\MinimapIcon.lua
+GUI\TitanPlugin.lua
+GUI\BidFrame.lua
+GUI\MasterFrame.lua
+GUI\SettingsFrame.lua
+GUI\MainFrame.lua
+
+Backups\ImportarBackup.lua
+Core\Init.lua
